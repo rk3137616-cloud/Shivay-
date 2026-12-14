@@ -1,0 +1,6 @@
+{
+  "name": "Madaan Medicose",
+  "description": "Kashipur's trusted medical store for genuine medicines, surgical supplies, baby care, and daily health essentials with direct WhatsApp enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
